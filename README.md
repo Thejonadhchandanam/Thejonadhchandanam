@@ -27,11 +27,11 @@ I build batch data pipelines that take raw data from cloud storage and databases
 - AWS data engineering services, end to end
 - Agentic AI: LLMs, tool use and the data pipelines behind them
 
-## 🚀 Projects (coming soon)
+## 🚀 Projects 
 - **AWS S3 → Databricks Lakehouse Pipeline:** medallion architecture with PySpark, Delta Live Tables, Databricks Jobs and Unity Catalog, serving gold tables to Power BI
 - **Tea Leaf Disease Detection:** hybrid CNN-ensemble image classifier (TensorFlow, scikit-learn)
 
-More projects on the way.
+
 
 ## 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/chandanam-thejonadh)
